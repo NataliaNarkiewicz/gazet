@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3f3",
+                        "on-primary-fixed-variant": "#004493",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#930100",
+                        "on-secondary-fixed-variant": "#4d4800",
+                        "inverse-on-surface": "#f1f1f1",
+                        "outline-variant": "#c2c6d4",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb4a8",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#d7ca00",
+                        "on-primary-container": "#aec7ff",
+                        "primary-container": "#0050aa",
+                        "primary": "#003a7e",
+                        "inverse-surface": "#2f3131",
+                        "on-background": "#1a1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#adc7ff",
+                        "secondary": "#676000",
+                        "surface-container": "#eeeeee",
+                        "tertiary": "#7f0000",
+                        "on-surface": "#1a1c1c",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#1c5cb6",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#1f1c00",
+                        "on-tertiary-fixed": "#410000",
+                        "on-secondary-container": "#6b6400",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-fixed": "#f5e700",
+                        "tertiary-container": "#ab0100",
+                        "primary-fixed-dim": "#adc7ff",
+                        "outline": "#737783",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#ffdad4",
+                        "on-surface-variant": "#424752",
+                        "secondary-container": "#f2e400",
+                        "on-tertiary-container": "#ffb5a9",
+                        "on-secondary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "surface-dim": "#dadada",
+                        "on-primary-fixed": "#001a41"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "xs": "4px",
+                        "base": "4px",
+                        "max-width": "1280px",
+                        "margin-desktop": "48px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "price-display": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "price-display": ["28px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                        "label-bold": ["12px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-surface-dim border-b border-outline-variant dark:border-outline docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center px-margin-desktop py-md w-full max-w-max-width mx-auto">
+<div class="flex items-center gap-xl">
+<span class="text-headline-md font-headline-md font-black text-primary dark:text-primary-fixed">LidlPromos</span>
+<div class="hidden md:flex items-center gap-lg font-body-md text-body-md">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1 hover:text-primary-container transition-colors" href="#">Weekly Ad</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors" href="#">Groceries</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors" href="#">Locations</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary-container dark:hover:text-primary-fixed-dim transition-colors" href="#">Rewards</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden lg:flex items-center gap-sm">
+<button class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined">location_on</span>
+                        Store Finder
+                    </button>
+</div>
+<div class="flex items-center gap-md border-l border-outline-variant pl-md ml-xs">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="favorite">favorite</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors relative" data-icon="shopping_cart">
+                        shopping_cart
+                        <span class="absolute -top-2 -right-2 bg-tertiary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">0</span>
+</button>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-full font-label-bold text-label-bold hover:bg-primary-container transition-colors active:scale-95 active:duration-75">Log In</button>
+</div>
+</div>
+</nav>
+</header>
+<main class="max-w-max-width mx-auto px-margin-desktop py-xl space-y-xl">
+<!-- Hero Promotional Banner -->
+<section class="relative w-full rounded-xl overflow-hidden bg-primary-container min-h-[400px] flex items-center">
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-transparent z-10"></div>
+<div class="relative z-20 px-xl w-full md:w-2/3">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-md py-xs rounded-full font-label-bold text-label-bold mb-md">TYLKO W TYM TYGODNIU</span>
+<h1 class="text-display-lg font-display-lg text-white mb-md">Wielkie Okazje Tygodnia</h1>
+<p class="text-body-lg font-body-lg text-white opacity-90 mb-xl max-w-md">Odkryj setki produktów w niesamowitych cenach. Od świeżych warzyw po ulubione marki kawy - wszystko taniej nawet o 50%!</p>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-xl py-md rounded-full font-headline-sm text-headline-sm hover:scale-105 transition-transform shadow-lg">Sprawdź gazetkę</button>
+</div>
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover object-center" data-alt="A bright and vibrant grocery store interior focusing on a fresh produce section with high-key lighting. The scene is filled with colorful vegetables and fruits like bell peppers, tomatoes, and citrus, creating a welcoming and modern retail atmosphere. The color palette emphasizes primary blues and warm yellows to align with a professional, high-contrast supermarket brand identity. The overall mood is energetic, clean, and commercial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxwvBWOJkQQB1nV0L92X6DBjOp20tVto54dm9Txv2gtkLrJKIF7DLBvuY5rWRzOsBkEGTkGUPhzTZ6PFQXW1sqE0fp_DK30JtUMy8_1GvSOdbs5_wWIQcrw7t8af5Pw5_vMaZanHc6U1wm9GZEGqbylA2s6rXOOl_OKMh9mrovzV77X8VUEkvq039Gc9xaWsY9dIDyziBbJ3FNSSfNzniMyT9TPmpGda8Kx6wet5YZOP5DyIPPTAbFfLxuBeYkXDYiMPGrEwNdIYc"/>
+</div>
+</section>
+<div class="flex flex-col lg:flex-row gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-64 space-y-md">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-md">Kategorie</h2>
+<div class="flex flex-wrap lg:flex-col gap-sm">
+<button class="flex items-center gap-sm px-md py-sm rounded-full bg-primary text-on-primary font-body-md text-body-md w-full text-left">
+<span class="material-symbols-outlined">restaurant</span>
+                            Wszystkie promocje
+                        </button>
+<button class="flex items-center gap-sm px-md py-sm rounded-full bg-surface-container hover:bg-surface-variant transition-colors text-on-surface-variant font-body-md text-body-md w-full text-left">
+<span class="material-symbols-outlined">eco</span>
+                            Owoce i Warzywa
+                        </button>
+<button class="flex items-center gap-sm px-md py-sm rounded-full bg-surface-container hover:bg-surface-variant transition-colors text-on-surface-variant font-body-md text-body-md w-full text-left">
+<span class="material-symbols-outlined">egg</span>
+                            Nabiał
+                        </button>
+<button class="flex items-center gap-sm px-md py-sm rounded-full bg-surface-container hover:bg-surface-variant transition-colors text-on-surface-variant font-body-md text-body-md w-full text-left">
+<span class="material-symbols-outlined">kebab_dining</span>
+                            Mięso
+                        </button>
+<button class="flex items-center gap-sm px-md py-sm rounded-full bg-surface-container hover:bg-surface-variant transition-colors text-on-surface-variant font-body-md text-body-md w-full text-left">
+<span class="material-symbols-outlined">local_drink</span>
+                            Napoje
+                        </button>
+</div>
+</div>
+<div class="bg-tertiary-container rounded-lg p-md text-on-tertiary-container">
+<h3 class="font-headline-sm text-headline-sm mb-xs">Aplikacja Lidl Plus</h3>
+<p class="font-body-sm text-body-sm mb-md">Aktywuj kupony i oszczędzaj jeszcze więcej przy kasie!</p>
+<button class="w-full bg-white text-tertiary py-sm rounded-full font-label-bold text-label-bold">Pobierz teraz</button>
+</div>
+</aside>
+<!-- Product Section -->
+<section class="flex-1 space-y-lg">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-primary">Super Ceny</h2>
+<div class="flex items-center gap-sm">
+<span class="text-body-sm text-on-surface-variant">Sortuj według:</span>
+<select class="bg-transparent border-none font-label-bold text-primary focus:ring-0 cursor-pointer">
+<option>Największa zniżka</option>
+<option>Cena: od najniższej</option>
+<option>Popularność</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product 1: Masło -->
+<div class="bg-white border border-outline-variant rounded-lg p-md hover:shadow-md transition-shadow group">
+<div class="relative h-48 mb-md rounded-lg overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="A professional studio product shot of a premium brick of butter on a minimalist white background. The lighting is soft and bright, highlighting the smooth texture and creamy color of the dairy product. The image reflects a clean, high-quality supermarket aesthetic with a focus on freshness and essential household groceries, fitting a modern and accessible retail brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_EU_44OHlmaJVebKzxM7LqnaEgk4M7uleGMLzAK-kR2onhrdDCs24Lpfs4SNbbeo1nzZnOzVzwIxskiqzGVVYH7fNaL4wZfNA-ghM7PxWyYBoHbogDirr5DGBr-UIeRA9J0ZNI4BvNHhRG2o6jxRZ2SLnhGQAw1WyhZNf6i65zdexQgzujry1usQe3BKVWhA5NOc8WmYsbxnAD4tMJ3mKxiAiGkSR436wSly0xs1hXVubKqfBotPvOwVtg6cwc_KJBpooJDegsew"/>
+<div class="absolute top-sm right-sm bg-tertiary text-white font-label-bold text-label-bold px-sm py-1 rounded-full shadow-sm">-33%</div>
+</div>
+<div class="space-y-xs mb-md">
+<span class="text-body-sm text-on-surface-variant font-medium">PILOS</span>
+<h3 class="font-body-md text-body-md font-bold h-12 overflow-hidden">Masło Ekstra Pilos 82% tłuszczu, 200g</h3>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="text-body-sm text-on-surface-variant line-through">7,49 zł</span>
+<span class="text-price-display font-price-display text-tertiary">4,99 zł</span>
+</div>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-container active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Product 2: Banany -->
+<div class="bg-white border border-outline-variant rounded-lg p-md hover:shadow-md transition-shadow group">
+<div class="relative h-48 mb-md rounded-lg overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="A close-up high-resolution photograph of a bunch of ripe, vibrant yellow premium bananas on a clean, light-mode background. The fruit appears fresh and unblemished, illuminated by bright daylight that accentuates the saturated yellow color. The visual style is commercial and appetizing, representing the highest quality of fresh produce available in a modern grocery store environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0XcLPQtEhatOxCKTzICO_4pXS_MnyVzv7IAFMl2VZNhJw4F3KOPktOZy1QXAXPLm_TLZnl0qhaJzzQexl7khF2i9zZdbsGijZM4y4peXD4PnNAbyifHAQhBp3CV6bjizYR9M2f41AYI5EmGqEq-An0NeF0jMVyZRQIS6vtr5OjJYgQ24peMfpGGu-rQstiJzf758pIsV9V61Cq_rAwvuNCgqSkVTkSkPvlYYbgc3UITRdky1Fbb4RVgU6OqMWQyObNRQbR4B83v4"/>
+<div class="absolute top-sm right-sm bg-tertiary text-white font-label-bold text-label-bold px-sm py-1 rounded-full shadow-sm">-50%</div>
+</div>
+<div class="space-y-xs mb-md">
+<span class="text-body-sm text-on-surface-variant font-medium">RYNEK LIDLA</span>
+<h3 class="font-body-md text-body-md font-bold h-12 overflow-hidden">Banany Premium, luzem 1kg</h3>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="text-body-sm text-on-surface-variant line-through">6,99 zł</span>
+<span class="text-price-display font-price-display text-tertiary">3,49 zł</span>
+</div>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-container active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Product 3: Kawa -->
+<div class="bg-white border border-outline-variant rounded-lg p-md hover:shadow-md transition-shadow group">
+<div class="relative h-48 mb-md rounded-lg overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform" data-alt="An elegant product photograph of a coffee bean bag and a cup of freshly brewed coffee, styled with a modern, high-contrast aesthetic. The setting is bright and clean with soft shadows, highlighting the rich dark tones of the coffee against a pristine white surface. The image evokes a sense of quality and morning energy, aligning with a premium grocery store brand that values both affordability and taste." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaOl8BAMOv9zNHHeXl__SvJBUX1LSnVEClzyTA8S6miaY0jaPMVVfrufCfInoXRYiNiu3LjeyPomBBBP_tVsClRc4QJtEiO_LEMqErF5_6wr20ALW7qfUvSTPnP5cLyWrYCsPOxpbo1tyRb6tZW4a_4iyQ5xvGT6RZWyG-IKQ9Uv5W_vk3ZwZiGMuAZU0Wg36-qBbes8Q3vsISlvEWf0a32Z-DTCi2c4AtIKbbDO_oXROOUXtP7j6O46mkMF__rFbJNM5aOLPc2bo"/>
+<div class="absolute top-sm right-sm bg-secondary-container text-on-secondary-container font-label-bold text-label-bold px-sm py-1 rounded-full shadow-sm">SUPERCENA</div>
+</div>
+<div class="space-y-xs mb-md">
+<span class="text-body-sm text-on-surface-variant font-medium">LAVAZZA</span>
+<h3 class="font-body-md text-body-md font-bold h-12 overflow-hidden">Kawa Lavazza Qualità Oro 250g</h3>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="text-body-sm text-on-surface-variant line-through">29,99 zł</span>
+<span class="text-price-display font-price-display text-secondary">19,99 zł</span>
+</div>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-container active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Secondary Promo Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter pt-xl">
+<div class="bg-secondary-container rounded-lg p-xl flex flex-col justify-center relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="text-headline-lg font-headline-lg text-on-secondary-container mb-sm">Zawsze Świeże</h4>
+<p class="text-body-md text-on-secondary-container mb-lg">Dostawy owoców i warzyw każdego ranka prosto od lokalnych dostawców.</p>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-full font-label-bold text-label-bold self-start">Dowiedz się więcej</button>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[120px] opacity-10 text-on-secondary-container" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="bg-surface-container-highest rounded-lg p-xl flex flex-col justify-center relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="text-headline-lg font-headline-lg text-primary mb-sm">Nasze Marki</h4>
+<p class="text-body-md text-on-surface-variant mb-lg">Wysoka jakość w dyskontowej cenie. Wybierz Pilos, Dulano lub Parkside.</p>
+<button class="border-2 border-primary text-primary px-lg py-sm rounded-full font-label-bold text-label-bold self-start">Zobacz ofertę</button>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[120px] opacity-10 text-primary" data-icon="verified">verified</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-inverse-surface mt-xl">
+<div class="w-full py-xl px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-gutter max-w-max-width mx-auto">
+<div class="space-y-md">
+<span class="text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed">LidlPromos</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant max-w-xs">© 2024 LidlPromos. All rights reserved. Radically accessible groceries.</p>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity" data-icon="instagram">photo_camera</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity" data-icon="youtube">video_library</span>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-md">
+<div class="flex flex-col gap-sm">
+<span class="font-label-bold text-on-surface">Customer Care</span>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-opacity font-body-sm text-body-sm" href="#">Help Center</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-opacity font-body-sm text-body-sm" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-bold text-on-surface">Legal</span>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-opacity font-body-sm text-body-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-opacity font-body-sm text-body-sm" href="#">Terms of Use</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-opacity font-body-sm text-body-sm" href="#">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
