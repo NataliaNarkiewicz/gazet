@@ -1,62 +1,402 @@
 <!DOCTYPE html>
-                    />
-
-                    ${product.promocja && product.promocja !== '-'
-                        ? `
-                        <div class="absolute top-3 right-3 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">
-                            ${product.promocja}
-                        </div>
-                        `
-                        : ''}
-
-                </div>
-
-                <div class="mb-4">
-
-                    <div class="text-sm text-gray-500 font-semibold mb-2 uppercase tracking-wide">
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ 
+<title>PromoSearch</title>
+ 
+<script src="https://cdn.tailwindcss.com"></script>
+ 
+<link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+rel="stylesheet"
+/>
+ 
+<link
+href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+rel="stylesheet"
+/>
+ 
+<style>
+    *{
+        font-family: 'Inter', sans-serif;
+    }
+ 
+    body{
+        background:#f4f6fb;
+    }
+ 
+    .glass{
+        backdrop-filter: blur(14px);
+        background: rgba(255,255,255,.7);
+    }
+ 
+    .material-symbols-outlined{
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+ 
+    .hero-bg{
+        background:
+        linear-gradient(
+            90deg,
+            rgba(0,64,140,.96) 0%,
+            rgba(0,80,170,.85) 45%,
+            rgba(0,80,170,.3) 100%
+        ),
+        url('https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1600&auto=format&fit=crop');
+        background-size: cover;
+        background-position:center;
+    }
+ 
+    .product-card:hover img{
+        transform: scale(1.07);
+    }
+ 
+    .product-card img{
+        transition:.35s ease;
+    }
+ 
+</style>
+</head>
+ 
+<body>
+ 
+<!-- NAVBAR -->
+ 
+<header class="sticky top-0 z-50 bg-[#0050aa]/95 backdrop-blur-xl border-b border-blue-400/30 shadow-xl">
+ 
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+ 
+        <div class="flex items-center gap-3">
+ 
+            <div class="w-12 h-12 rounded-2xl bg-yellow-400 flex items-center justify-center shadow-lg">
+                <span class="material-symbols-outlined text-[#0050aa] font-bold">
+                    shopping_cart
+                </span>
+            </div>
+ 
+            <div>
+                <h1 class="text-3xl font-black text-white tracking-tight">
+                    PromoSearch
+                </h1>
+ 
+                <p class="text-blue-100 text-sm">
+                    najlepsze promocje z gazetek
+                </p>
+            </div>
+ 
+        </div>
+ 
+        <div class="hidden lg:flex items-center gap-10 text-white font-semibold">
+ 
+            <a href="#" class="hover:text-yellow-300 transition">
+                Promocje
+            </a>
+ 
+            <a href="#" class="hover:text-yellow-300 transition">
+                Sklepy
+            </a>
+ 
+            <a href="#" class="hover:text-yellow-300 transition">
+                Kategorie
+            </a>
+ 
+        </div>
+ 
+    </div>
+ 
+</header>
+ 
+<!-- HERO -->
+ 
+<section class="max-w-7xl mx-auto px-6 mt-8">
+ 
+    <div class="hero-bg rounded-[40px] overflow-hidden min-h-[420px] flex items-center shadow-2xl relative">
+ 
+        <div class="absolute inset-0 bg-black/10"></div>
+ 
+        <div class="relative z-10 p-10 md:p-16 max-w-2xl">
+ 
+            <div class="inline-flex items-center gap-2 bg-yellow-400 text-black px-5 py-2 rounded-full font-black text-sm shadow-2xl">
+ 
+                <span class="material-symbols-outlined text-[18px]">
+                    local_offer
+                </span>
+ 
+                NAJLEPSZE PROMOCJE TYGODNIA
+ 
+            </div>
+ 
+            <h2 class="text-5xl md:text-7xl leading-none font-black text-white mt-7 drop-shadow-2xl">
+ 
+                Znajdź
+                <span class="text-yellow-300">
+                    najlepsze ceny
+                </span>
+                w Lidl
+ 
+            </h2>
+ 
+            <p class="text-white/90 text-xl leading-relaxed mt-8 max-w-xl">
+ 
+                Automatycznie pobierane promocje z bazy danych.
+                Szybkie wyszukiwanie produktów, cen i okazji.
+ 
+            </p>
+ 
+            <div class="mt-10 flex flex-wrap gap-4">
+ 
+                <button class="bg-yellow-400 hover:bg-yellow-300 text-black px-8 py-4 rounded-2xl font-black text-lg shadow-2xl transition hover:scale-105">
+ 
+                    Sprawdź promocje
+ 
+                </button>
+ 
+                <button class="glass border border-white/20 text-white px-8 py-4 rounded-2xl font-bold">
+ 
+                    Zobacz sklepy
+ 
+                </button>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- TOP BAR -->
+ 
+<section class="max-w-7xl mx-auto px-6 mt-12">
+ 
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+ 
+        <div>
+ 
+            <h3 class="text-5xl font-black text-[#003b82]">
+                Super Ceny
+            </h3>
+ 
+            <p class="text-gray-500 mt-2 text-lg">
+                Najnowsze produkty z bazy danych
+            </p>
+ 
+        </div>
+ 
+        <div class="flex items-center gap-4">
+ 
+            <div class="bg-white rounded-2xl px-5 py-3 shadow-lg border border-gray-100 flex items-center gap-3">
+ 
+                <span class="material-symbols-outlined text-[#0050aa]">
+                    search
+                </span>
+ 
+                <input
+                type="text"
+                placeholder="Szukaj produktu..."
+                class="outline-none bg-transparent w-52"
+                id="searchInput"
+                />
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<!-- PRODUCTS -->
+ 
+<section class="max-w-7xl mx-auto px-6 py-10">
+ 
+    <div
+    id="products-container"
+    class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-8"
+    >
+ 
+    </div>
+ 
+</section>
+ 
+<script>
+ 
+const SUPABASE_URL =
+'https://xtucjfzxwfxnlowjwxgk.supabase.co/rest/v1';
+ 
+const SUPABASE_KEY =
+'https://xtucjfzxwfxnlowjwxgk.supabase.co/rest/v1';
+ 
+let allProducts = [];
+ 
+async function loadProducts() {
+ 
+    try {
+ 
+        const response = await fetch(
+            `${SUPABASE_URL}/produkty?select=*`,
+            {
+                headers:{
+                    apikey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh0dWNqZnp4d2Z4bmxvd2p3eGdrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4MDg0NzIsImV4cCI6MjA5MTM4NDQ3Mn0.CpIjKKhbXrNAnEefZYU-4T1jUWI7whpygeiXZggNvQs',
+                    Authorization:'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh0dWNqZnp4d2Z4bmxvd2p3eGdrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU4MDg0NzIsImV4cCI6MjA5MTM4NDQ3Mn0.CpIjKKhbXrNAnEefZYU-4T1jUWI7whpygeiXZggNvQs'
+                }
+            }
+        );
+ 
+        const products = await response.json();
+ 
+        allProducts = products;
+ 
+        renderProducts(products);
+ 
+    } catch(error){
+ 
+        console.error(error);
+ 
+    }
+ 
+}
+ 
+function renderProducts(products){
+ 
+    const container =
+    document.getElementById('products-container');
+ 
+    container.innerHTML = '';
+ 
+    products.forEach(product => {
+ 
+        const promoBadge =
+        product.promocja &&
+        product.promocja !== '-'
+        ?
+        `
+        <div class="absolute top-4 right-4 bg-red-600 text-white text-xs font-black px-4 py-2 rounded-full shadow-xl">
+            ${product.promocja}
+        </div>
+        `
+        :
+        '';
+ 
+        const card =
+        document.createElement('div');
+ 
+        card.className =
+        `
+        product-card
+        bg-white
+        rounded-[32px]
+        overflow-hidden
+        shadow-lg
+        hover:shadow-2xl
+        transition-all
+        duration-300
+        hover:-translate-y-2
+        border
+        border-gray-100
+        `;
+ 
+        card.innerHTML = `
+ 
+            <div class="relative h-72 bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden flex items-center justify-center">
+ 
+                <img
+                src="https://placehold.co/600x600/f5f5f5/0050aa?text=${encodeURIComponent(product.nazwa)}"
+                class="w-full h-full object-contain p-8"
+                />
+ 
+                ${promoBadge}
+ 
+            </div>
+ 
+            <div class="p-6">
+ 
+                <div class="flex items-center justify-between mb-4">
+ 
+                    <div class="text-sm font-black tracking-wider uppercase text-[#0050aa]">
                         ${product.sklep || 'Lidl'}
                     </div>
-
-                    <h3 class="text-lg font-bold min-h-[56px] leading-tight">
-                        ${product.nazwa}
-                    </h3>
-
-                </div>
-
-                <div class="flex items-center justify-between mt-6">
-
-                    <div>
-                        <div class="text-3xl font-black text-red-600">
-                            ${Number(product.cena).toFixed(2)} zł
-                        </div>
+ 
+                    <div class="w-10 h-10 rounded-2xl bg-blue-50 flex items-center justify-center">
+ 
+                        <span class="material-symbols-outlined text-[#0050aa] text-[20px]">
+                            shopping_bag
+                        </span>
+ 
                     </div>
-
-                    <button class="w-12 h-12 rounded-full bg-blue-700 text-white flex items-center justify-center hover:bg-blue-800 transition-all active:scale-90">
-                        <span class="material-symbols-outlined">
+ 
+                </div>
+ 
+                <h3 class="text-2xl font-black leading-tight min-h-[88px] text-gray-900">
+ 
+                    ${product.nazwa}
+ 
+                </h3>
+ 
+                <div class="mt-8 flex items-end justify-between">
+ 
+                    <div>
+ 
+                        <div class="text-sm text-gray-400 font-semibold mb-1">
+                            cena
+                        </div>
+ 
+                        <div class="text-5xl font-black text-[#d40000] leading-none">
+ 
+                            ${Number(product.cena).toFixed(2)}
+                            <span class="text-2xl">
+                                zł
+                            </span>
+ 
+                        </div>
+ 
+                    </div>
+ 
+                    <button class="w-16 h-16 rounded-3xl bg-[#0050aa] hover:bg-[#003f8a] text-white shadow-2xl transition hover:scale-110 flex items-center justify-center">
+ 
+                        <span class="material-symbols-outlined text-[30px]">
                             add
                         </span>
+ 
                     </button>
-
+ 
                 </div>
-            `;
-
-            container.appendChild(card);
-        });
-
-    } catch (error) {
-
-        console.error(error);
-
-        document.getElementById('products-container').innerHTML = `
-            <div class="col-span-full bg-red-100 border border-red-300 text-red-700 p-6 rounded-xl text-center font-bold">
-                Błąd ładowania produktów z Supabase
+ 
             </div>
+ 
         `;
-    }
+ 
+        container.appendChild(card);
+ 
+    });
+ 
 }
-
+ 
+document
+.getElementById('searchInput')
+.addEventListener('input', e => {
+ 
+    const value =
+    e.target.value.toLowerCase();
+ 
+    const filtered =
+    allProducts.filter(product =>
+        product.nazwa.toLowerCase().includes(value)
+    );
+ 
+    renderProducts(filtered);
+ 
+});
+ 
 loadProducts();
+ 
 </script>
-
+ 
 </body>
 </html>
